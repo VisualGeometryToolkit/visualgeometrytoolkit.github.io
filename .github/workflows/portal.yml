@@ -35,6 +35,19 @@ jobs:
       - name: Landing page over the root redirect
         run: |
           cp -r index.html style.css main.js shared icons .nojekyll "$RUNNER_TEMP/site/"
+      - name: The released JSON Schemas at their $ids (/schemas/)
+        # Every schema a released VisualGeometryToolkitIO version's docs publish
+        # (VisualGeometryToolkitIO/vX.Y.Z/schemas/), so an unreleased schema is never
+        # served at its $id. A schema file never changes (a changed schema is a new
+        # version, a new file), so the union over the releases is the published set,
+        # taken in version order (the newest release's copy of a file wins).
+        run: |
+          out="$RUNNER_TEMP/site/schemas"
+          mkdir -p "$out"
+          for d in $(ls -d "$RUNNER_TEMP"/site/VisualGeometryToolkitIO/v[0-9]*.[0-9]*.[0-9]*/schemas 2>/dev/null | sort -V); do
+            cp -r "$d"/. "$out/"
+          done
+          test -s "$RUNNER_TEMP/site/schemas/vgio/cameras/v6.0.json"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ runner.temp }}/site

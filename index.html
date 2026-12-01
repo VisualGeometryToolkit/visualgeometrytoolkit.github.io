@@ -116,7 +116,7 @@ flowchart TD
     click PL href "https://visualgeometrytoolkit.github.io/PoseLib/" _blank
     click LODR href "https://localoptimizationdoneright.github.io" _blank
     click BB href "https://blobboards.github.io" _blank
-    click PS href "https://visualgeometrytoolkit.github.io/PanoramaStitching.jl/dev/" _blank
+    click PS href "https://visualgeometrytoolkit.github.io/PanoramaStitching.jl/stable/" _blank
     click P1 href "https://arxiv.org/pdf/2606.27385" _blank
     click P2 href "https://arxiv.org/pdf/2610.05743" _blank
     click P3 href "https://arxiv.org/pdf/2608.28830" _blank
@@ -134,71 +134,71 @@ flowchart TD
       <img src="icons/vgc.svg" alt="" width="56" height="56">
       <h3>VisualGeometryToolkitCore.jl</h3>
       <p>The types and algorithms of multiple-view geometry: coordinate frames, camera and lens models, geometric primitives, projective transforms and minimal solvers, with physical units throughout, and the contracts the toolkit's robust estimators implement.</p>
-      <p class="install"><code>pkg&gt; add VisualGeometryToolkitCore</code> · General</p>
+      <p class="install"><code>pkg&gt; add VisualGeometryToolkitCore</code> · General · v0.14.0</p>
       <p class="links"><a href="https://visualgeometrytoolkit.github.io/VisualGeometryToolkitCore/">docs</a><a href="https://github.com/VisualGeometryToolkit/VisualGeometryToolkit.jl/tree/main/VisualGeometryToolkitCore">code</a></p>
     </article>
     <article class="card">
       <img src="icons/vgio.svg" alt="" width="56" height="56">
       <h3>VisualGeometryToolkitIO.jl</h3>
       <p>File formats for the stack: cameras, poses, rigs, trajectories and target measurements as self-describing JSON files that declare their conventions (pixel frame, length unit, rotation encoding, pose direction), plus COLMAP models and databases.</p>
-      <p class="install"><code>pkg&gt; add VisualGeometryToolkitIO</code> · General</p>
+      <p class="install"><code>pkg&gt; add VisualGeometryToolkitIO</code> · General · v0.12.0</p>
       <p class="links"><a href="https://visualgeometrytoolkit.github.io/VisualGeometryToolkitIO/">docs</a><a href="https://github.com/VisualGeometryToolkit/VisualGeometryToolkit.jl/tree/main/VisualGeometryToolkitIO">code</a></p>
     </article>
     <article class="card">
       <img src="icons/vgf.svg" alt="" width="56" height="56">
       <h3>VisualGeometryToolkitFeatures.jl</h3>
       <p>Feature detection, description and matching: ASIFT detection and nearest-neighbour descriptor matching in one KernelAbstractions implementation for the CPU and every GPU backend.</p>
-      <p class="install"><code>pkg&gt; add VisualGeometryToolkitFeatures</code> · General</p>
+      <p class="install"><code>pkg&gt; add VisualGeometryToolkitFeatures</code> · General · v0.10.0</p>
       <p class="links"><a href="https://visualgeometrytoolkit.github.io/VisualGeometryToolkitFeatures/">docs</a><a href="https://github.com/VisualGeometryToolkit/VisualGeometryToolkit.jl/tree/main/VisualGeometryToolkitFeatures">code</a></p>
     </article>
     <article class="card">
       <img src="icons/rvg.svg" alt="" width="56" height="56">
       <h3>VisualGeometryToolkitEstimation.jl</h3>
       <p>Robust estimation for geometric vision: one generic RANSAC loop and the problems for lines, homographies, fundamental and essential matrices, absolute pose, radial cameras, relative-pose bundle refinement, and hand-eye and robot-world calibration.</p>
-      <p class="install"><code>pkg&gt; add VisualGeometryToolkitEstimation</code> · General</p>
+      <p class="install"><code>pkg&gt; add VisualGeometryToolkitEstimation</code> · General · v0.13.0</p>
       <p class="links"><a href="https://visualgeometrytoolkit.github.io/VisualGeometryToolkitEstimation/">docs</a><a href="https://github.com/VisualGeometryToolkit/VisualGeometryToolkit.jl/tree/main/VisualGeometryToolkitEstimation">code</a></p>
     </article>
     <article class="card">
       <img src="icons/vgeval.svg" alt="" width="56" height="56">
       <h3>VisualGeometryToolkitEval.jl</h3>
       <p>The evaluation package: pose-error statistics with bootstrap intervals, cross-validated hyperparameter tuning configured in TOML, an evaluator that composes a RANSAC scorer with a local optimizer, pool and dataset readers, and a framework for reproducible experiments.</p>
-      <p class="install"><code>pkg&gt; add VisualGeometryToolkitEval</code> · General</p>
+      <p class="install"><code>pkg&gt; add VisualGeometryToolkitEval</code> · General · v0.12.0</p>
       <p class="links"><a href="https://visualgeometrytoolkit.github.io/VisualGeometryToolkitEval/">docs</a><a href="https://github.com/VisualGeometryToolkit/VisualGeometryToolkit.jl/tree/main/VisualGeometryToolkitEval">code</a></p>
     </article>
     <article class="card">
       <img src="icons/poselib.svg" alt="" width="56" height="56">
       <h3>PoseLib.jl</h3>
       <p>Julia bindings to <a href="https://github.com/PoseLib/PoseLib">PoseLib</a>, the C++ library of minimal solvers and robust refiners for camera pose estimation by Viktor Larsson and contributors.</p>
-      <p class="install"><code>pkg&gt; add PoseLib</code> · General</p>
+      <p class="install"><code>pkg&gt; add PoseLib</code> · General · v0.4.0</p>
       <p class="links"><a href="https://visualgeometrytoolkit.github.io/PoseLib/">docs</a><a href="https://github.com/VisualGeometryToolkit/VisualGeometryToolkit.jl/tree/main/PoseLib">code</a></p>
     </article>
     <article class="card">
       <img src="icons/rsdr.svg" alt="" width="56" height="56">
       <h3>RANSACScoringDoneRight.jl</h3>
       <p>The scale-free marginal score for RANSAC: the best inlier partition with the inlier scale integrated out, so no inlier threshold is set, plus baseline scorers and CPU and GPU pool evaluators.</p>
-      <p class="install"><code>pkg&gt; add RANSACScoringDoneRight</code> · General</p>
+      <p class="install"><code>pkg&gt; add RANSACScoringDoneRight</code> · General · v0.9.0</p>
       <p class="links"><a href="https://ransacscoringdoneright.github.io">docs</a><a href="https://github.com/VisualGeometryToolkit/RANSACScoringDoneRight.jl">code</a></p>
     </article>
     <article class="card">
       <img src="icons/lodr.svg" alt="" width="56" height="56">
       <h3>LocalOptimizationDoneRight.jl</h3>
       <p>The paper's robust local optimizers, ready to compose into any RANSAC of the stack, for essential matrix, fundamental matrix and homography estimation.</p>
-      <p class="install"><code>pkg&gt; add LocalOptimizationDoneRight</code> · General</p>
+      <p class="install"><code>pkg&gt; add LocalOptimizationDoneRight</code> · General · v0.8.0</p>
       <p class="links"><a href="https://localoptimizationdoneright.github.io">docs</a><a href="https://github.com/VisualGeometryToolkit/LocalOptimizationDoneRight.jl">code</a></p>
     </article>
     <article class="card">
       <img src="icons/blobboards.svg" alt="" width="56" height="56">
       <h3>BlobBoards.jl</h3>
       <p>A fiducial marker system: printable boards covered in a dense, multi-scale field of Gaussian blobs, found, identified and posed from hundreds of blob correspondences on the CPU or a GPU.</p>
-      <p class="install"><code>pkg&gt; add BlobBoards</code> · General</p>
+      <p class="install"><code>pkg&gt; add BlobBoards</code> · General · v0.8.0</p>
       <p class="links"><a href="https://blobboards.github.io">docs</a><a href="https://github.com/VisualGeometryToolkit/BlobBoards.jl">code</a></p>
     </article>
     <article class="card">
       <img src="icons/panorama.svg" alt="" width="56" height="56">
       <h3>PanoramaStitching.jl</h3>
       <p>The panorama of a camera that only rotated, through a calibrated lens of any field of view (fisheyes past 90° included): frame rotations by RANSAC on bearings, robust rotation averaging and a rotation bundle.</p>
-      <p class="install"><code>pkg&gt; add PanoramaStitching</code> · General</p>
-      <p class="links"><a href="https://visualgeometrytoolkit.github.io/PanoramaStitching.jl/dev/">docs</a><a href="https://github.com/VisualGeometryToolkit/PanoramaStitching.jl">code</a></p>
+      <p class="install"><code>pkg&gt; add PanoramaStitching</code> · General · v0.11.1</p>
+      <p class="links"><a href="https://visualgeometrytoolkit.github.io/PanoramaStitching.jl/stable/">docs</a><a href="https://github.com/VisualGeometryToolkit/PanoramaStitching.jl">code</a></p>
     </article>
   </div>
 </section>
@@ -211,14 +211,14 @@ flowchart TD
       <img src="https://visualradiometrytoolkit.github.io/icons/vrt_logo.svg" alt="" width="56" height="56">
       <h3>Visual Radiometry Toolkit</h3>
       <p>Radiometric camera models on top of the toolkit's cameras: what decides how much light a pixel collects (vignetting, aperture, focus), with environment lights, materials and textured targets. Radiometry lifts geometry: it follows the toolkit's conventions, and nothing in the toolkit depends on it. Two packages, VisualRadiometryToolkitCore and VisualRadiometryToolkitIO.</p>
-      <p class="install"><code>pkg&gt; add VisualRadiometryToolkitCore</code> · General</p>
+      <p class="install"><code>pkg&gt; add VisualRadiometryToolkitCore</code> · General · v0.3.0 (VisualRadiometryToolkitIO v0.2.0)</p>
       <p class="links"><a href="https://visualradiometrytoolkit.github.io">project</a><a href="https://visualradiometrytoolkit.github.io/VisualRadiometryToolkitCore/">docs</a><a href="https://github.com/VisualRadiometryToolkit/visualradiometrytoolkit.github.io">code</a></p>
     </article>
     <article class="card">
       <img src="icons/radiometric.svg" alt="" width="56" height="56">
       <h3>RadiometricCamera.jl</h3>
       <p>Lifts any central camera model of the toolkit to a radiometric one, with a finite aperture, a free-form focus surface and a generic vignetting function, and calibrates it by inverse rendering on the RAW photosites of ordinary calibration images.</p>
-      <p class="install"><code>pkg&gt; add RadiometricCamera</code> · <a href="https://github.com/prittjam/CauRegistry.jl">CauRegistry</a>, after <code>pkg&gt; registry add General</code> and <code>pkg&gt; registry add https://github.com/prittjam/CauRegistry.jl</code>; it will move to General</p>
+      <p class="install"><code>pkg&gt; add RadiometricCamera</code> · <a href="https://github.com/prittjam/CauRegistry.jl">CauRegistry</a> · v0.5.0, after <code>pkg&gt; registry add General</code> and <code>pkg&gt; registry add https://github.com/prittjam/CauRegistry.jl</code>; it will move to General</p>
       <p class="links"><a href="https://realcamerasareradiometric.github.io">project</a><a href="https://realcamerasareradiometric.github.io/docs/">docs</a><a href="https://github.com/RealCamerasAreRadiometric/realcamerasareradiometric.github.io">code</a></p>
     </article>
   </div>

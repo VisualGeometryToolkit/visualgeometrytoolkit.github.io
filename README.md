@@ -61,9 +61,13 @@ VisualGeometryToolkit.jl's `gh-pages`, aggregated by MultiDocumenter
 LocalOptimizationDoneRight and BlobBoards keep their docs on their own project
 sites (`<project>.github.io`); the portal links to them, and their old
 `/<Project>/` paths are redirect pages. The landing page links each monorepo
-package's own Documenter site,
-`https://visualgeometrytoolkit.github.io/VisualGeometryToolkit.jl/<Package>/stable/`,
-and PanoramaStitching's at
-`https://visualgeometrytoolkit.github.io/PanoramaStitching.jl/dev/`. The Portal workflow runs on push, nightly, by hand, and on the `docs-updated`
+package's docs in the portal, `https://visualgeometrytoolkit.github.io/<Package>/`
+(the version selector's default is `stable`, the latest release), and
+PanoramaStitching's at
+`https://visualgeometrytoolkit.github.io/PanoramaStitching.jl/stable/`. Each
+package card names the package's latest registered version: update it with each
+release. The workflow also serves VisualGeometryToolkitIO's released JSON Schemas
+at their `$id`s, `https://visualgeometrytoolkit.github.io/schemas/vgio/<kind>/v<major>.<minor>.json`
+(the union of the `schemas/` of every released IO version's docs). The Portal workflow runs on push, nightly, by hand, and on the `docs-updated`
 repository_dispatch from the monorepo's Docs workflow. Pages is served from
 the workflow (source: GitHub Actions), not from `main`.
